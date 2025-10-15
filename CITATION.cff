@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this code or dataset, please cite the associated paper:"
+title: "Barents Sea Atlantification Driven by a Shift in Atmospheric Synoptic Timescale"
+authors:
+  - family-names: Hordoir
+    given-names: Robinson
+  - family-names: Jahanmard
+    given-names: Vahidreza
+  - family-names: Isachsen
+    given-names: Pål Erik
+  - family-names: Löptien
+    given-names: Ulrike
+  - family-names: Dietze
+    given-names: Heiner
+  - family-names: Sandø
+    given-names: Anne Britt
+  - family-names: Lien
+    given-names: Vidar S.
+date-released: 2025-10-15
+version: 1.0.0
+type: article
+url: https://www.researchsquare.com/article/rs-6046335/v1
+doi: 10.21203/rs.3.rs-6046335/v1
+repository-code: https://github.com/vahidrezaj/your-repo-name
+keywords:
+  - Barents Sea
+  - Atlantification
+  - Atmospheric variability
+  - Deep learning
+  - Ocean circulation

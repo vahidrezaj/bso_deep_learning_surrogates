@@ -1,0 +1,4 @@
+# MATLAB autosave files
+*.asv
+data/
+*.mat
