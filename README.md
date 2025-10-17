@@ -24,13 +24,14 @@ This repository enables reproducibility of the experiments and results presented
 ## 📁 Repository Structure
 
    ```matlab
-data/ % Sea level pressure (SLP) input data and simulated BSO flow from the NEMO-NAA10km model
+data/ % Sea level pressure (SLP) input data (from ERA5) and simulated BSO flow from the NEMO-NAA10km model
 functions/ % MATLAB helper functions
 nets/ % Trained deep learning models (9 models with different random seeds)
 figures/ % Figures referenced in Hordoir et al. (2025)
 results/ % Output data corresponding to the figures presented in the reference paper
 inference.m % Script to run inference using trained models
 exchange_hf_experiment.m % Sensitivity experiment script (as described in the paper)
+synoptic_slp_Tm_trend.m % Computing trend of SLP spectral mean period
    ```
 
 ---
@@ -47,6 +48,10 @@ exchange_hf_experiment.m % Sensitivity experiment script (as described in the pa
    ```matlab
    exchange_hf_experiment
    ```
+5. To calculate SLP spectral mean period within the frequency range of 21 days, run:
+   ```matlab
+   synoptic_slp_Tm_trend
+   ```
 
 Modify paths as needed depending on your system configuration.
 
@@ -61,5 +66,7 @@ This project is licensed under the [MIT License](https://opensource.org/license/
 ## 📬 Contact
 
 For questions or collaborations, please contact:
+
 Vahidreza Jahanmard – [vahidreza.jahanmard@taltech.ee](mailto:vahidreza.jahanmard@taltech.ee)
+
 Tallinn University of Technology
